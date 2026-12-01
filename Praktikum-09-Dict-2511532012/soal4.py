@@ -1,6 +1,6 @@
-absen = set(input().split())
+absen = set(input("Banyak Siswa :").split())
 kelas = set(absen)
-kumpul = set(input().split())
+kumpul = set(input("Siswa Yang Kumpul :").split())
 
 jumlah_kumpul = len(kumpul)
 belum = absen - kumpul

@@ -1,4 +1,4 @@
-n = int(input())
+n = int(input("Banyak Contributor :"))
 setoran = {}
 
 for _ in range(n):
