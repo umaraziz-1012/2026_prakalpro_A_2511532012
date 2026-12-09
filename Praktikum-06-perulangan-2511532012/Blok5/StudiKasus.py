@@ -4,11 +4,10 @@ number_of_students = int(input("Number of students: "))
 while number_of_students <= 0:
     print("Invalid Student count")
     number_of_students = int(input("Number of students: "))
-
+    
 passed = 0
 total = 0
 excellent = 0
-lowest = 101
 
 for i in range(1, number_of_students + 1):
     print("Student", i)
